@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "title": "لينكاتي",
  "subtitle": "كل تطبيقاتي ومواقعي",
  "sections": [
@@ -45,7 +45,7 @@
    "desc": "مزرعة إيزومتريك على نمط Township: أرض مربعات، بيت ومخزن ومخبز وسوق وبئر وحظيرة، زرع وحصاد ومستويات وتوسيع.",
    "pkg": "com.mekky.elgheit",
    "file": "el-gheit.apk",
-   "url": null,
+   "url": "https://ghawth-app.github.io/el-gheit/el-gheit.apk",
    "state": "sent",
    "aliases": [
     "الغيط",
@@ -250,7 +250,7 @@
    "desc": "قرآن وأذان وسيرة كاملة وقصص الأنبياء واستماع أوفلاين.",
    "pkg": "com.mekky.ghawth",
    "file": "Ghawth-1.35.apk",
-   "url": null,
+   "url": "https://ghawth-app.github.io/11-Ghawth-1.35.apk",
    "state": "sent",
    "aliases": [
     "غوث",
@@ -946,6 +946,125 @@
     "movies"
    ],
    "date": "2026-12-04"
+  },
+  {
+   "id": "deutschsite",
+   "name": "دويتشه (الموقع)",
+   "type": "site",
+   "sec": "edu",
+   "ver": null,
+   "desc": "تعلّم الألمانية من الصفر لحد B2: ٧٨ درس، صوت على كل جملة، تدريب نطق بالمايك، اختبار كتابة، وقسم قواعد A1.",
+   "pkg": null,
+   "file": null,
+   "url": "https://ghawth-app.github.io/deutsch/",
+   "state": "live",
+   "aliases": [
+    "دويتشه",
+    "Deutsch",
+    "الألماني",
+    "الماني",
+    "German",
+    "موقع الألماني"
+   ],
+   "date": "2026-12-13"
+  },
+  {
+   "id": "deutschapp",
+   "name": "دويتشه (التطبيق)",
+   "type": "app",
+   "sec": "edu",
+   "ver": "1.0",
+   "desc": "نفس محتوى موقع دويتشه كتطبيق أوفلاين، والصوت كله مدمج جواه بصوت يونس (٦٢٩٣ ملف صوت) والتقدم محفوظ.",
+   "pkg": null,
+   "file": "deutsch.apk",
+   "url": null,
+   "state": "sent",
+   "aliases": [
+    "دويتشه",
+    "Deutsch",
+    "تطبيق الألماني",
+    "الألماني"
+   ],
+   "date": "2026-12-14"
+  },
+  {
+   "id": "tahweela",
+   "name": "تحويله",
+   "type": "site",
+   "sec": "tools",
+   "ver": null,
+   "desc": "تحويل صور JPG لـ PNG في ثانية، كذا صورة مرة واحدة، من غير تسجيل، وكمان فصل الخلفية.",
+   "pkg": null,
+   "file": null,
+   "url": "https://ghawth-app.github.io/tahweela/",
+   "state": "live",
+   "aliases": [
+    "تحويله",
+    "تحويل",
+    "Tahweela",
+    "JPG to PNG",
+    "فصل الخلفية"
+   ],
+   "date": "2026-12-14"
+  },
+  {
+   "id": "forsa",
+   "name": "فرصة",
+   "type": "site",
+   "sec": "edu",
+   "ver": null,
+   "desc": "٧١ كورس مجاني بشهادة في ٩ مجالات، وكل كورس مكتوب شهادته مجانية ولا بفلوس، وكمان ٩ كورسات عربية من عندنا بشهادة إتمام.",
+   "pkg": null,
+   "file": null,
+   "url": "https://ghawth-app.github.io/forsa/",
+   "state": "live",
+   "aliases": [
+    "فرصة",
+    "Forsa",
+    "كورسات",
+    "كورسات مجانية",
+    "شهادة"
+   ],
+   "date": "2026-12-14"
+  },
+  {
+   "id": "mahan",
+   "name": "مِهَن — الموقع الشامل",
+   "type": "site",
+   "sec": "sites",
+   "ver": null,
+   "desc": "٨ أقسام: تصميم، مونتاج، بلندر و3D، قانون، قرآن وحديث وقصص الأنبياء، كورة بترتيب ٨ دوريات، وقصص كوميدية وأطفال.",
+   "pkg": null,
+   "file": null,
+   "url": "https://ghawth-app.github.io/mahan/",
+   "state": "live",
+   "aliases": [
+    "مهن",
+    "مِهَن",
+    "Mihan",
+    "الموقع الشامل",
+    "موقع شامل"
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "islamicvillage",
+   "name": "القرية الإسلامية",
+   "type": "site",
+   "sec": "games",
+   "ver": null,
+   "desc": "مزرعة إيزومتريك: ازرع واربي الحيوانات ووسّع أرضك وارتقِ ١٠٠ مستوى، والحفظ تلقائي وتكمّل من حيث وقفت.",
+   "pkg": null,
+   "file": null,
+   "url": "https://ghawth-app.github.io/islamic-village/",
+   "state": "live",
+   "aliases": [
+    "القرية الإسلامية",
+    "القرية الاسلامية",
+    "Islamic Village",
+    "قرية"
+   ],
+   "date": "2026-12-11"
   }
  ]
 }
